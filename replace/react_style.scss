@@ -1,0 +1,57 @@
+// Global
+.cs_lh_1 {
+  line-height: 1;
+}
+
+.overflow-initial {
+  overflow: initial;
+}
+
+.cs_border_0 {
+  border: 0;
+}
+
+.cs_radiur_5 {
+  border-radius: 5px;
+}
+
+.cs_bg {
+  background-repeat: "no-repeat";
+  background-size: "cover";
+  background-position: center;
+}
+
+.all-section-bg {
+  background-image: url(assets/img/bg/pages-bg1.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+//Rating star
+.cs_rating_style_1 {
+  display: flex;
+  gap: 5px;
+}
+.cs_rating_wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+// homepage
+.homepage6-body {
+  .header-btn6,
+  .header-btn7 {
+    span {
+      display: none;
+    }
+  }
+  .header-btn6 {
+    text-transform: uppercase;
+  }
+}
+
+// Slider
+.swiper-pagination-bullet {
+  opacity: initial;
+}

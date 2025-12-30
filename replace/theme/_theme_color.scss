@@ -1,0 +1,72 @@
+@import "../utils/colors";
+
+:root {
+  --primary: #090b0e;
+  --secondary: #3d4c5e;
+  --accentColor: #4e2fda;
+  --accentColor2: #fb3189;
+  --primary-font: "Figtree", sans-serif;
+  --white: #ffffff;
+
+  .homepage2-body,
+  .homepage3-body {
+    // Both are same accent
+    --accentColor: #fb3189;
+  }
+
+  .homepage4-body,
+  .homepage6-body {
+    // Both are same accent
+    --accentColor: #ff0a54;
+  }
+  .homepage5-body {
+    --accentColor: #adff1c;
+  }
+
+  .homepage7-body {
+    --accentColor: #0d47a1;
+    --accentColor2: #ff6610;
+  }
+  .homepage8-body {
+    --accentColor: #1b6cfc;
+  }
+  .homepage9-body {
+    --primary: #090b0e;
+    --secondary: #3d4c5e;
+    --accent: #4e2fda;
+    --primary-font: "Figtree", sans-serif;
+  }
+  .homepage10-body {
+    --accentColor: #ff6610;
+  }
+  .homepage11-body {
+    --primary: #090b0e;
+    --secondary: #3d4c5e;
+    --accent: #4e2fda;
+    --primary-font: "Figtree", sans-serif;
+  }
+  .homepage12-body {
+    --primary: #090b0e;
+    --secondary: #3d4c5e;
+    --accent: #4e2fda;
+    --primary-font: "Figtree", sans-serif;
+  }
+  .homepage13-body {
+    --primary: #090b0e;
+    --secondary: #3d4c5e;
+    --accent: #4e2fda;
+    --primary-font: "Figtree", sans-serif;
+  }
+  .homepage14-body {
+    --primary: #090b0e;
+    --secondary: #3d4c5e;
+    --accent: #4e2fda;
+    --primary-font: "Figtree", sans-serif;
+  }
+  .homepage15-body {
+    --primary: #090b0e;
+    --secondary: #3d4c5e;
+    --accent: #4e2fda;
+    --primary-font: "Figtree", sans-serif;
+  }
+}
